@@ -1,3 +1,5 @@
+> Org-wide baseline: [`AGENTS.org.md`](./AGENTS.org.md) — this file takes precedence where they overlap.
+
 # AGENTS.md
 
 Context for AI coding agents working in this repo. For human-facing setup and
@@ -104,7 +106,7 @@ Use two separate virtual environments:
 Preferred local arm-worker env setup on this machine:
 
 ```bash
-cd /Users/alexchan/Documents/hephaestus/polymer-indentation
+cd /Users/alexchan/Documents/Ursa/polymer-indentation
 pyenv install 3.10.18          # skip if already installed
 /Users/alexchan/.pyenv/versions/3.10.18/bin/python -m venv .venv-arm
 source .venv-arm/bin/activate
